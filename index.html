@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple E-Commerce Store</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h2>ShopStore</h2>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#products" class="nav-link">Products</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <div class="nav-cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count">0</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Welcome to ShopStore</h1>
+        <p>Discover amazing products at great prices</p>
+        <a href="#products" class="cta-button">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+      <div class="container">
+        <h2>Our Products</h2>
+        <div class="products-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/wireless-headphone.jpg" alt="Wireless Headphones" />
+            </div>
+            <div class="product-info">
+              <h3>Wireless Headphones</h3>
+              <p class="product-description">
+                High-quality wireless headphones with noise cancellation and
+                long battery life.
+              </p>
+              <div class="product-price">
+                <span class="price">₹7,999</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/smart-watch.jpg" alt="Smart Watch" />
+            </div>
+            <div class="product-info">
+              <h3>Smart Watch</h3>
+              <p class="product-description">
+                Feature-rich smartwatch with health tracking and notifications.
+              </p>
+              <div class="product-price">
+                <span class="price">₹15,999</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/smartphone.jpg" alt="Smartphone" />
+            </div>
+            <div class="product-info">
+              <h3>Smartphone Pro</h3>
+              <p class="product-description">
+                Latest smartphone with 5G connectivity, 128GB storage, and
+                triple camera setup.
+              </p>
+              <div class="product-price">
+                <span class="price">₹24,999</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/laptop-bag.jpg" alt="Laptop Bag" />
+            </div>
+            <div class="product-info">
+              <h3>Premium Laptop Bag</h3>
+              <p class="product-description">
+                Water-resistant laptop bag with multiple compartments and padded
+                shoulder strap.
+              </p>
+              <div class="product-price">
+                <span class="price">₹2,499</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/wireless-mouse.jpg" alt="Wireless Mouse" />
+            </div>
+            <div class="product-info">
+              <h3>Wireless Mouse</h3>
+              <p class="product-description">
+                Ergonomic wireless mouse with precision tracking and 12-month
+                battery life.
+              </p>
+              <div class="product-price">
+                <span class="price">₹899</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/cotton-tshirt.jpg" alt="T-Shirt" />
+            </div>
+            <div class="product-info">
+              <h3>Cotton T-Shirt</h3>
+              <p class="product-description">
+                Premium cotton t-shirt with comfortable fit and durable fabric.
+                Available in multiple colors.
+              </p>
+              <div class="product-price">
+                <span class="price">₹599</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/ceramic-coffee-mug.jpg" alt="Coffee Mug" />
+            </div>
+            <div class="product-info">
+              <h3>Ceramic Coffee Mug</h3>
+              <p class="product-description">
+                Elegant ceramic coffee mug with heat-resistant handle. Perfect
+                for your morning coffee.
+              </p>
+              <div class="product-price">
+                <span class="price">₹349</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/travel-backpack.jpg" alt="Backpack" />
+            </div>
+            <div class="product-info">
+              <h3>Travel Backpack</h3>
+              <p class="product-description">
+                Durable travel backpack with 30L capacity, multiple pockets, and
+                USB charging port.
+              </p>
+              <div class="product-price">
+                <span class="price">₹1,899</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <!-- Product 9 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/bluetooth-speaker.jpg" alt="Bluetooth Speaker" />
+            </div>
+            <div class="product-info">
+              <h3>Bluetooth Speaker</h3>
+              <p class="product-description">
+                Portable bluetooth speaker with 360° sound, waterproof design,
+                and 12-hour battery life.
+              </p>
+              <div class="product-price">
+                <span class="price">₹3,999</span>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2>About Us</h2>
+        <p>
+          We are dedicated to providing high-quality products at affordable
+          prices. Our mission is to make shopping easy and enjoyable for
+          everyone.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <p>info@shopstore.com</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <p>+1 (555) 123-4567</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <p>123 Shopping St, City, State 12345</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-modal-content">
+        <div class="cart-modal-header">
+          <h3>Shopping Cart</h3>
+          <span class="close-cart">&times;</span>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <p class="empty-cart-message">Your cart is empty</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2024 ShopStore. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
